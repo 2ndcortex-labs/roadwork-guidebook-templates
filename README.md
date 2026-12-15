@@ -20,7 +20,7 @@ Reusable, organization-wide **Roadwork Guidebook Templates** (`kind: template`) 
 Point your project's `guidebook-templates` setting (in `roadwork/config.json` or via `ROADWORK_CONFIG` in `.claude/settings.json`) to this repository:
 
 ```text
-/roadwork-config guidebook-templates https://github.com/2ndcortex-labs/guidebooks
+/roadwork-config guidebook-templates https://github.com/2ndcortex-labs/roadwork-guidebook-templates
 ```
 
 Or via `ROADWORK_CONFIG` in `.claude/settings.json`:
@@ -28,7 +28,7 @@ Or via `ROADWORK_CONFIG` in `.claude/settings.json`:
 ```json
 {
   "env": {
-    "ROADWORK_CONFIG": "{\"guidebook-templates\":\"https://github.com/2ndcortex-labs/guidebooks\"}"
+    "ROADWORK_CONFIG": "{\"guidebook-templates\":\"https://github.com/2ndcortex-labs/roadwork-guidebook-templates\"}"
   }
 }
 ```
